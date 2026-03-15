@@ -1,0 +1,1 @@
+g++ main.cc helloworld.cc -o hello  $(pkg-config --cflags --libs gtkmm-3.0)
